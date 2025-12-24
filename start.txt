@@ -1,0 +1,9 @@
+xauusd-telegram-bot/
+│
+├── bot.py
+├── strategy.py
+├── risk.py
+├── config.py
+├── requirements.txt
+├── Procfile
+└── .env.example
